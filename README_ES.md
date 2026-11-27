@@ -86,13 +86,15 @@ El portfolio público incluye capturas de la aplicación y una presentación. **
 
 ## Experiencia que conecta con los datos
 
+En el NCC supervisé la monitorización y el reporting de **más de 25 sistemas, 10 SLA y más de 10 proveedores**, con aproximadamente **72 cuadros de mando e informes**. Son métricas del alcance operativo.
+
 - **Acción contra el Hambre España — Transformación Digital:** prácticas finalizadas de 670 horas en arquitectura y calidad de datos para acción anticipatoria en Níger.
 - **United Nations Global Service Centre (2020–2025):** Information Systems Officer y Network Control Center Manager; continuidad operativa, infraestructura crítica, telecomunicaciones, IoT, energía, HVAC, monitorización y reporting.
 - Trayectoria previa en gestión de servicios y operaciones IT en organizaciones como **Atlas Copco, BT, Banco Santander y Abbott**.
 
 ## Herramientas y áreas de trabajo
 
-**Dirección de servicios:** ITSM · Service Delivery · Operaciones críticas · Digital Workplace · Equipos · Gobierno de proveedores y contratos · SLA/KPI · Revisiones del servicio · Mejora continua · Transición de servicios · ServiceNow (transición de procesos de Office 365).
+**Dirección de servicios:** ITSM · Service Delivery · Operaciones críticas · Digital Workplace · Equipos · Gobierno de proveedores y contratos · SLA/KPI · Revisiones del servicio · Mejora continua · Transición de servicios · ServiceNow (tres años en operaciones del NCC y participación en la transición de procesos de Office 365 en Atlas Copco) · ELK (tres años en el NCC).
 
 **Analítica consolidada:** Power BI · DAX · MySQL · Monitorización IoT · Calidad del dato · Reporting operativo.
 
