@@ -86,13 +86,15 @@ The public portfolio includes application screenshots and a presentation. **Sour
 
 ## Experience connected to data
 
+In the NCC, I oversaw monitoring and reporting for **more than 25 systems, 10 SLAs and more than 10 suppliers**, using approximately **72 dashboards and reports**. These are operational scope measures.
+
 - **Action Against Hunger Spain — Digital Transformation:** completed 670-hour internship in data architecture and quality for anticipatory action in Niger.
 - **United Nations Global Service Centre (2020–2025):** Information Systems Officer and Network Control Center Manager; operational continuity, critical infrastructure, telecommunications, IoT, energy, HVAC, monitoring and reporting.
 - Previous experience in IT service management and operations at organisations including **Atlas Copco, BT, Banco Santander and Abbott**.
 
 ## Tools and areas of work
 
-**Service leadership:** ITSM · Service Delivery · Critical Operations · Digital Workplace · Team Leadership · Supplier & Contract Governance · SLA/KPI · Service Reviews · Continual Improvement · Service Transition · ServiceNow (Office 365 service-process transition).
+**Service leadership:** ITSM · Service Delivery · Critical Operations · Digital Workplace · Team Leadership · Supplier & Contract Governance · SLA/KPI · Service Reviews · Continual Improvement · Service Transition · ServiceNow (three years in NCC operations and participation in the Office 365 service-process transition at Atlas Copco) · ELK (three years in the NCC).
 
 **Established analytics:** Power BI · DAX · MySQL · IoT monitoring · Data Quality · Operational Reporting.
 
